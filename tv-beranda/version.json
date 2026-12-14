@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.6.0",
+  "versionCode": 999,
+  "versionName": "9.9.9-test",
   "apkUrl": "https://raw.githubusercontent.com/muhammadismat-byte/rikarifma-downloads/main/tv-beranda/beranda-latest.apk",
-  "notes": "Auto-update aktif sejak 1.6.0"
+  "notes": "uji pipeline"
 }
